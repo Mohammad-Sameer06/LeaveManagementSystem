@@ -1,0 +1,14 @@
+# Compiled class file
+*.class
+
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Tomcat and Log files
+logs/
+*.war
